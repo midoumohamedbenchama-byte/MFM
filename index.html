@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description" content="Music, Industrialization, Taylorism & Culture — an editorial digital exhibition by Benchama Mohammed.">
+  <title>Music / Human Engineering — An Editorial Exhibition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    /* Default experience is the keyboard-driven presentation deck. */
+    try {
+      if (localStorage.getItem("exhibition-mode") === "scroll") {
+        document.documentElement.classList.remove("presentation");
+      } else {
+        document.documentElement.classList.add("presentation");
+      }
+    } catch (e) { document.documentElement.classList.add("presentation"); }
+  </script>
+  <noscript><style>#preloader{display:none!important}</style></noscript>
+</head>
+<body>
+
+  <!-- ============ CINEMATIC GRAIN / FLASH ============ -->
+  <div class="grain" aria-hidden="true"></div>
+  <div id="flash" class="flash" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- ============ TEXT MATCH-CUT PRELOADER ============ -->
+  <div id="preloader" class="preloader" role="status" aria-live="polite">
+    <div class="preloader__paper" aria-hidden="true"></div>
+    <div class="preloader__streams" aria-hidden="true">
+      <div class="stream stream--1">We all know about the famous Industrial Revolution and how it changed the course of the world however its impact on the arts the creative world especially music is not often discussed music was also one of the fields affected by this revolution even if its influence was indirect in a way before the industrial revolution music was primarily experienced through live performances traditional instruments and local cultural practices</div>
+      <div class="stream stream--2">Before the Industrial Revolution you could stand almost anywhere on earth and hear individual sounds in clear perspective it was once local and acoustic relying neither on technology nor electricity but mainly on human creativity this gave it its unique character and shaped the music we know today</div>
+      <div class="stream stream--3">Improvements in manufacturing contributed to the production of instruments such as pianos and brass instruments while advances in engineering eventually supported the development of electrical and electronic instruments one of the most important breakthroughs was sound recording</div>
+      <div class="stream stream--4">In 1877 Thomas Edison developed the phonograph which made it possible to record and reproduce sound later commercial records allowed musical performances to be reproduced and distributed to large audiences music was no longer limited to the time and place of its original performance</div>
+      <div class="stream stream--5">Electric guitars helped shape rock music synthesizers and drum machines became important in electronic music and synth pop sampling technology allowed producers to take fragments of existing recordings and transform them into new compositions technology expanded the range of sounds artists could create</div>
+      <div class="stream stream--6">Taylorism was developed by Frederick Winslow Taylor in the late nineteenth and early twentieth centuries it aimed to improve industrial productivity through scientific management standardized procedures and the division of work into specialized tasks</div>
+      <div class="stream stream--7">Music allows individuals and communities to express their identities preserve traditions and communicate emotions and ideas it is also a way through which people understand themselves and relate to others technology may transform expression but it does not replace the human need to express themselves</div>
+    </div>
+    <div class="preloader__focus">
+      <div class="focus-word" id="focus-word">MUSIC</div>
+      <div class="pillars" aria-hidden="true">
+        <span>MUSIC</span><i>•</i><span>INDUSTRY</span><i>•</i><span>TAYLORISM</span><i>•</i><span>CULTURE</span>
+      </div>
+    </div>
+    <div class="preloader__meta"><span>ARCHIVE / 19 FRAGMENTS</span><span>HUMAN ENGINEERING</span></div>
+    <button class="preloader__skip" id="skip-intro" type="button" aria-label="Skip introduction">SKIP INTRO <span>↗</span></button>
+  </div>
+
+  <!-- ============ FIXED CHROME ============ -->
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" aria-label="M/HE — Music · Human Engineering — back to top">
+      <span class="brand__mark">M<span>/</span>HE</span>
+      <span class="brand__sub">Music · Human Engineering</span>
+    </a>
+    <nav class="chapter-nav" aria-label="Chapters">
+      <button type="button" data-target="opening">01 <span>Genesis</span></button>
+      <button type="button" data-target="record">02 <span>Record</span></button>
+      <button type="button" data-target="signal">03 <span>Signal</span></button>
+      <button type="button" data-target="screen">04 <span>Screen</span></button>
+      <button type="button" data-target="taylorism">05 <span>System</span></button>
+      <button type="button" data-target="culture">06 <span>Culture</span></button>
+      <button type="button" data-target="outro">07 <span>Sources</span></button>
+    </nav>
+    <button class="mode-toggle" id="mode-toggle" type="button" aria-label="Switch between presentation and scroll mode">SCROLL MODE</button>
+    <div class="header__status"><span class="status-dot"></span> LIVE ARCHIVE</div>
+  </header>
+
+  <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+
+  <main id="top">
+
+    <!-- ============ 01 / SLIDES 1–4 : THE ACOUSTIC AGE ============ -->
+    <section class="scene scene--opening" id="opening" data-chapter="01" aria-label="Genesis — before the machine">
+      <video class="ambient-video" data-src="assets/media/media1.mp4" poster="assets/media/image1.png" muted loop playsinline preload="none" aria-hidden="true"></video>
+      <div class="scene__veil scene__veil--paper"></div>
+      <div class="editorial-stack">
+        <article class="panel panel--lead" data-depth="0.10">
+          <div class="eyebrow"><span class="rule"></span> Chapter 01 — Genesis</div>
+          <h1 class="display display--xl">Before the machine,<br><em>music was a room.</em></h1>
+          <p class="lede">We all know about the famous Industrial Revolution and how it changed the course of the world. However, its impact on the arts — the creative world, especially music — is not often discussed.</p>
+        </article>
+        <article class="panel panel--aside" data-depth="0.24">
+          <span class="folio">01 / 04</span>
+          <p>Before the Industrial Revolution, music was primarily experienced through live performances, traditional instruments, and local cultural practices. It was deeply connected to human expression, social gatherings, and cultural identity.</p>
+          <div class="tilt-card" data-tilt>
+            <img src="assets/media/image2.jpeg" alt="Archival industrial-era imagery" loading="lazy">
+            <span class="tilt-card__caption">Fig. 01 — The local & the acoustic</span>
+          </div>
+        </article>
+        <article class="panel panel--question" data-depth="0.16">
+          <span class="eyebrow">The central question</span>
+          <p class="question">How did industrialization change music <em>without eliminating its fundamental human purpose?</em></p>
+          <span class="scroll-hint">Scroll to continue <i>↓</i></span>
+        </article>
+      </div>
+      <div class="ambient-light" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ 02 / SLIDES 5–6 : THE REPRODUCIBLE PRODUCT ============ -->
+    <section class="scene scene--record" id="record" data-chapter="02" aria-label="Record — the reproducible product">
+      <div class="archive-grid">
+        <figure class="archive-figure archive-figure--left" data-depth="0.22" data-tilt>
+          <img src="assets/media/image6.jpeg" alt="Historical photograph of early recording technology" loading="lazy">
+          <figcaption>PLATE I — The machine enters the room</figcaption>
+        </figure>
+        <div class="archive-copy" data-depth="0.08">
+          <span class="eyebrow"><span class="rule"></span> Chapter 02 — 1877</span>
+          <h2 class="display">A voice,<br><em>kept twice.</em></h2>
+          <p>The Industrial Revolution began in Britain during the eighteenth century and gradually transformed manufacturing, transportation, and communication. Improvements in manufacturing contributed to the production of pianos and brass instruments, while advances in engineering eventually supported electrical and electronic instruments.</p>
+          <p>In 1877, Thomas Edison developed the phonograph, which made it possible to record and reproduce sound. Later, commercial records allowed musical performances to be reproduced and distributed to large audiences.</p>
+          <p class="pull">Music was no longer limited to the time and place of its original performance. <em>It could become a reproducible product.</em></p>
+        </div>
+        <figure class="archive-figure archive-figure--right" data-depth="0.30" data-tilt>
+          <img src="assets/media/image7.jpeg" alt="Historical photograph of a phonograph or early audio device" loading="lazy">
+          <figcaption>PLATE II — Edison's phonograph</figcaption>
+        </figure>
+      </div>
+      <span class="year-ghost" aria-hidden="true" data-year="1877"></span>
+    </section>
+
+    <!-- ============ 03 / SLIDE 7 : THE EXPANDED PALETTE ============ -->
+    <section class="scene scene--signal" id="signal" data-chapter="03" aria-label="Signal — the expanded palette">
+      <video class="backdrop-video" id="video-signal" data-src="assets/media/media2.mp4" poster="assets/media/image8.png" muted loop playsinline preload="none" aria-label="Ambient studio footage"></video>
+      <div class="scene__veil scene__veil--dark"></div>
+      <div class="signal-copy" data-depth="0.12">
+        <span class="eyebrow"><span class="rule"></span> Chapter 03 — Signal</span>
+        <h2 class="display display--lg">The palette<br><em>of sound expands.</em></h2>
+        <div class="signal-columns">
+          <p>Electric guitars helped shape rock music. Synthesizers and drum machines became important in electronic music and synth-pop. Sampling technology allowed producers to take fragments of existing recordings and transform them into new compositions.</p>
+          <p>Consider a modern producer working with a digital audio workstation: piano, electronic drums, recorded vocals, synthesizers and manipulated samples in a single composition. Pitch, timing and artificial reverberation can create sounds that do not exist naturally.</p>
+        </div>
+        <p class="signal-thesis">Technology did not create these genres alone — cultural exchange, social movements and human creativity were equally important. <em>The essential change was that technology expanded the range of sounds artists could create and manipulate.</em></p>
+      </div>
+      <div class="signal-ticker" aria-hidden="true"><span>ROCK · DISCO · HIP-HOP · ELECTRONIC · SYNTH-POP · SAMPLING · </span><span>ROCK · DISCO · HIP-HOP · ELECTRONIC · SYNTH-POP · SAMPLING · </span></div>
+    </section>
+
+    <!-- ============ 04 / SLIDES 8–9 : AUDIO INTERLUDE ============ -->
+    <section class="scene scene--audio" id="audio" data-chapter="04" aria-label="Listening room — interactive audio">
+      <div class="audio-head">
+        <span class="eyebrow"><span class="rule"></span> Interlude — The listening room</span>
+        <h2 class="display display--lg">Press play.<br><em>Listen to the machinery.</em></h2>
+        <p class="audio-intro">Two recordings from the archive. Touch the vinyl to begin — the waveform responds to the sound itself.</p>
+      </div>
+      <div class="audio-decks">
+        <article class="deck" data-deck="a">
+          <div class="deck__vinyl" data-vinyl>
+            <div class="vinyl__label"><img src="assets/media/image10.png" alt="Cover artwork for the first recording" loading="lazy"></div>
+            <div class="vinyl__grooves" aria-hidden="true"></div>
+            <div class="vinyl__spindle" aria-hidden="true"></div>
+          </div>
+          <div class="deck__body">
+            <span class="deck__index">SIDE A / 08</span>
+            <h3>B2b <span>(Instrumental)</span></h3>
+            <p>Charli xcx — electronic production, sampled texture, synthetic pulse.</p>
+            <canvas class="waveform" data-waveform width="600" height="90" aria-hidden="true"></canvas>
+            <div class="deck__controls">
+              <button class="play-btn" type="button" data-audio-play aria-label="Play Side A"><span class="play-icon">▶</span></button>
+              <div class="deck__time"><span data-audio-current>0:00</span> / <span data-audio-duration>0:00</span></div>
+              <div class="deck__bars"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <audio data-audio src="assets/media/media3.mp3" preload="metadata"></audio>
+          </div>
+        </article>
+
+        <article class="deck deck--reverse" data-deck="b">
+          <div class="deck__vinyl" data-vinyl>
+            <div class="vinyl__label"><img src="assets/media/image11.jpeg" alt="Cover artwork for Thriller" loading="lazy"></div>
+            <div class="vinyl__grooves" aria-hidden="true"></div>
+            <div class="vinyl__spindle" aria-hidden="true"></div>
+          </div>
+          <div class="deck__body">
+            <span class="deck__index">SIDE B / 09</span>
+            <h3>Thriller <span>(Instrumental)</span></h3>
+            <p>Michael Jackson — the rhythm section as architecture; pop as cinema.</p>
+            <canvas class="waveform" data-waveform width="600" height="90" aria-hidden="true"></canvas>
+            <div class="deck__controls">
+              <button class="play-btn" type="button" data-audio-play aria-label="Play Side B"><span class="play-icon">▶</span></button>
+              <div class="deck__time"><span data-audio-current>0:00</span> / <span data-audio-duration>0:00</span></div>
+              <div class="deck__bars"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <audio data-audio src="assets/media/media4.mp3" preload="metadata"></audio>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 05 / SLIDES 10–11 : THE AUDIOVISUAL TURN ============ -->
+    <section class="scene scene--screen" id="screen" data-chapter="05" aria-label="Screen — the audiovisual turn">
+      <article class="film film--one">
+        <div class="film__media">
+          <video class="trim-video" id="video-rosalia" data-src="assets/media/media5.mp4" poster="assets/media/image12.png"
+                 data-trim-start="35858" data-trim-end="154646.2708" muted loop playsinline preload="none"
+                 aria-label="ROSALÍA — Berghain, trimmed excerpt"></video>
+          <div class="film__scrim"></div>
+          <div class="film__badge"><span>EXCERPT / 10</span><strong>ROSALÍA — Berghain</strong><small data-trim-label>35.858s → 52.088s</small></div>
+          <button class="film__control" type="button" data-video-toggle aria-label="Pause video">❚❚</button>
+        </div>
+        <div class="film__copy">
+          <span class="eyebrow"><span class="rule"></span> Chapter 04 — Image</span>
+          <h2 class="display">Sound<br><em>learns to be seen.</em></h2>
+          <p>Industrial and technological developments also transformed the relationship between music and images. During the silent-film era, musicians often performed live to accompany films. With synchronized sound cinema in the late 1920s, recorded music could become part of the film itself.</p>
+          <p>Later, television and music videos created new ways for audiences to experience songs. Michael Jackson's <em>Thriller</em>, released in 1983, demonstrated how a music video could become an artistic production in its own right.</p>
+          <p class="film__thesis">Music changed from an experience based primarily on sound into something increasingly audiovisual.</p>
+        </div>
+      </article>
+
+      <article class="film film--two">
+        <div class="film__media">
+          <video class="trim-video" id="video-charli" data-src="assets/media/media6.mp4" poster="assets/media/image13.png"
+                 data-trim-start="20908" data-trim-end="119642.3541" muted loop playsinline preload="none"
+                 aria-label="Charli xcx — Camera, trimmed excerpt"></video>
+          <div class="film__scrim"></div>
+          <div class="film__badge"><span>EXCERPT / 11</span><strong>Charli xcx — Camera</strong><small data-trim-label>20.908s → 37.169s</small></div>
+          <button class="film__control" type="button" data-video-toggle aria-label="Pause video">❚❚</button>
+        </div>
+        <div class="film__copy film__copy--short">
+          <span class="eyebrow"><span class="rule"></span> After the image</span>
+          <p>Today, lighting, camera movement, editing, costumes and visual effects can influence how audiences interpret a song — and understand an artist's identity.</p>
+          <p class="film__thesis">The frame becomes an instrument.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ CINEMATIC INTERSTITIAL : TAYLORISM ============ -->
+    <section class="interstitial interstitial--taylorism" id="interstitial-taylorism" aria-label="Taylorism interstitial">
+      <div class="interstitial__grid" aria-hidden="true"></div>
+      <div class="interstitial__sweep" aria-hidden="true"></div>
+      <div class="interstitial__inner">
+        <div class="interstitial__label" data-int-label>INTERVAL 05 — THE SYSTEM</div>
+        <h2 class="kinetic-word" data-kinetic="TAYLORISM" aria-label="Taylorism">
+          <span>T</span><span>A</span><span>Y</span><span>L</span><span>O</span><span>R</span><span>I</span><span>S</span><span>M</span>
+        </h2>
+        <div class="interstitial__foot"><span>SCIENTIFIC MANAGEMENT</span><span>STANDARDISATION</span><span>DIVISION OF LABOUR</span></div>
+      </div>
+    </section>
+
+    <!-- ============ 06 / SLIDES 12–13 : THE ORGANISATION OF SOUND ============ -->
+    <section class="scene scene--taylorism" id="taylorism" data-chapter="06" aria-label="Taylorism — the organisation of sound">
+      <img class="chapter-bg" src="assets/media/image14.jpeg" alt="" aria-hidden="true" loading="lazy">
+      <div class="scene__veil scene__veil--dark-heavy"></div>
+      <div class="system-layout">
+        <div class="system-head" data-depth="0.08">
+          <span class="eyebrow"><span class="rule"></span> Chapter 05 — System</span>
+          <h2 class="display display--xl">The song<br><em>as an assembly line.</em></h2>
+          <p class="lede">Taylorism was developed by Frederick Winslow Taylor in the late nineteenth and early twentieth centuries. It aimed to improve industrial productivity through scientific management, standardized procedures, and the division of work into specialized tasks.</p>
+        </div>
+        <div class="system-copy" data-depth="0.14">
+          <p>Imagine a production team working on a pop song: one person develops the instrumental, another writes the lyrics, another creates the vocal melody, a singer records the performance, and an engineer mixes the final track. Each person specializes in a particular task, and the production follows an organized workflow.</p>
+          <p>This division of labor can save time, improve technical consistency, and allow a team to produce multiple songs. But when efficiency and commercial success become the main priorities, artists may feel pressured to repeat successful formulas instead of experimenting.</p>
+          <p class="pull">Collaboration itself is not Taylorism. The connection becomes stronger when creative work is standardized, tightly managed, and measured primarily through productivity.</p>
+        </div>
+        <div class="system-cases">
+          <article class="case" data-tilt><span>CASE 01 / 1959</span><h3>Motown Records</h3><p>Berry Gordy coordinated songwriters, producers, instrumentalists, singers and engineers in Detroit — the Holland–Dozier–Holland team helped create a recognizable musical identity.</p></article>
+          <article class="case" data-tilt><span>CASE 02 / 1980s</span><h3>Stock Aitken Waterman</h3><p>A British songwriting and production team whose methods developed a recognizable sound across Kylie Minogue, Rick Astley and beyond.</p></article>
+          <article class="case" data-tilt><span>TODAY</span><h3>Songwriting camps</h3><p>Specialized roles and organized workflows continue — yet success still depends on talent, performance, experimentation and innovation, not efficiency alone.</p></article>
+        </div>
+        <p class="system-coda">Music can be industrially organized without becoming artistically meaningless.</p>
+      </div>
+    </section>
+
+    <!-- ============ CINEMATIC INTERSTITIAL : CULTURE ============ -->
+    <section class="interstitial interstitial--culture" id="interstitial-culture" aria-label="Culture interstitial">
+      <div class="culture-halo" aria-hidden="true"></div>
+      <div class="interstitial__inner">
+        <div class="interstitial__label" data-int-label>INTERVAL 06 — THE MEANING</div>
+        <h2 class="kinetic-word kinetic-word--culture" aria-label="Culture">
+          <span>C</span><span>U</span><span>L</span><span>T</span><span>U</span><span>R</span><span>E</span>
+        </h2>
+        <div class="interstitial__foot"><span>IDENTITY</span><span>TRADITION</span><span>EXCHANGE</span></div>
+      </div>
+    </section>
+
+    <!-- ============ 07 / SLIDE 14 : CULTURE ============ -->
+    <section class="scene scene--culture" id="culture" data-chapter="07" aria-label="Culture — music as human life">
+      <video class="trim-video" id="video-beyonce" data-src="assets/media/media7.mp4" poster="assets/media/image15.png"
+             data-trim-start="183282" data-trim-end="162849" muted loop playsinline preload="none"
+             aria-label="Beyoncé — All Night, trimmed excerpt"></video>
+      <div class="scene__veil scene__veil--culture"></div>
+      <div class="culture-copy culture-copy--top" data-depth="0.10">
+        <span class="eyebrow"><span class="rule"></span> Chapter 06 — Culture</span>
+        <h2 class="display display--lg">Still<br><em>deeply human.</em></h2>
+        <p>Despite all these technological and industrial transformations, music remains fundamentally connected to human life. It allows individuals and communities to express their identities, preserve traditions, and communicate emotions and ideas.</p>
+      </div>
+      <div class="culture-copy culture-copy--bottom" data-depth="0.14">
+        <p>Consider Algerian <em>Raï</em> — born in particular regional and social contexts, expressing love, everyday life, frustration and changing realities. Recording and international distribution helped it reach audiences far beyond its original settings. Billie Holiday's <em>Strange Fruit</em> became a powerful statement against racist violence.</p>
+        <p>Globalization lets an Algerian listener encounter American hip-hop, Korean pop, Indian film music and Nigerian Afrobeats on the same digital platform — opportunities for exchange, collaboration and innovation, alongside questions of ownership and recognition.</p>
+        <p class="culture-thesis">Music is not simply a product to be consumed. It is a way through which people understand themselves and relate to others.</p>
+      </div>
+      <div class="film__badge film__badge--floating"><span>EXCERPT / 14</span><strong>Beyoncé — All Night</strong><small data-trim-label>183.282s → 219.004s</small></div>
+      <button class="film__control film__control--floating" type="button" data-video-toggle aria-label="Pause video">❚❚</button>
+    </section>
+
+    <!-- ============ 08 / SLIDES 15–16 : CONCLUSION ============ -->
+    <section class="scene scene--conclusion" id="conclusion" data-chapter="08" aria-label="Conclusion — a reflection of humanity">
+      <div class="collage" id="collage">
+        <img class="collage__item collage__item--1" data-collage src="assets/media/image16.jpeg" alt="Portrait from the visual archive" loading="lazy">
+        <img class="collage__item collage__item--2" data-collage src="assets/media/image17.jpeg" alt="Portrait from the visual archive" loading="lazy">
+        <img class="collage__item collage__item--3" data-collage src="assets/media/image18.jpeg" alt="Portrait from the visual archive" loading="lazy">
+        <img class="collage__item collage__item--4" data-collage src="assets/media/image19.png" alt="Portrait from the visual archive" loading="lazy">
+        <img class="collage__item collage__item--5" data-collage src="assets/media/image20.jpeg" alt="Portrait from the visual archive" loading="lazy">
+        <img class="collage__item collage__item--6" data-collage src="assets/media/image21.jpeg" alt="Portrait from the visual archive" loading="lazy">
+        <img class="collage__item collage__item--7" data-collage src="assets/media/image22.jpeg" alt="Portrait from the visual archive" loading="lazy">
+        <img class="collage__item collage__item--8" data-collage src="assets/media/image23.jpeg" alt="Portrait from the visual archive" loading="lazy">
+      </div>
+      <div class="scene__veil scene__veil--conclusion"></div>
+      <div class="conclusion-inner">
+        <div class="conclusion-title" data-depth="0.08">
+          <span class="eyebrow"><span class="rule"></span> Conclusion / 15</span>
+          <h2 class="display display--xl">Music:<br><em>A Reflection<br>of Humanity.</em></h2>
+          <button class="layout-toggle" id="layout-toggle" type="button" aria-pressed="false">VIEW INDEX <span>⇄</span></button>
+        </div>
+        <div class="conclusion-copy" data-depth="0.16">
+          <p>We have explored how industrialization transformed music technologically, economically and culturally: how technology expanded the possibilities of sound, how Taylorist principles influenced the organization of production, and how music continues to shape cultures and societies.</p>
+          <p>But there is something deeper connecting all these dimensions: <em>the human being.</em> And this is precisely what makes music relevant to Human Engineering.</p>
+          <p>A machine can generate a melody, and technology can reproduce a voice — but understanding the cultural significance, emotional context and personal meaning of music involves much more than producing sound.</p>
+          <p class="pull">Technology may transform the way humans express themselves, <em>but it does not replace the human need to express themselves.</em></p>
+          <p>Ultimately, studying music is also studying humanity: how we communicate, how we feel, how we influence each other, and how we evolve alongside the technologies we create.</p>
+          <p class="thanks">Thank you for listening.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 / SLIDES 17–19 : SOURCES & CREDITS ============ -->
+    <section class="scene scene--outro" id="outro" data-chapter="09" aria-label="Sources and credits">
+      <div class="outro-glow" aria-hidden="true"></div>
+      <div class="outro-inner">
+        <header class="outro-head">
+          <span class="eyebrow"><span class="rule"></span> Epilogue — The record</span>
+          <h2 class="display display--lg">Sources<span class="outro-period">.</span></h2>
+        </header>
+
+        <div class="sources-block">
+          <div class="sources-col">
+            <h3><span>I</span> Industrialization &amp; the history of music</h3>
+            <ol>
+              <li><strong>Library of Congress</strong> — <em>Timeline of Recorded Sound</em>. History of the phonograph, records, radio, magnetic tape, CDs, and digital music. <a href="https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/" target="_blank" rel="noopener">↗</a></li>
+              <li><strong>David L. Morton Jr.</strong> — <em>Sound Recording: The Life Story of a Technology</em> (2006). <a href="https://doi.org/10.56021/9780801883989" target="_blank" rel="noopener">↗</a></li>
+              <li><strong>Pekka Gronow</strong> — <em>Music Recording and the Recording Industry</em> (2021). <a href="https://doi.org/10.1093/oxfordhb/9780190081379.013.59" target="_blank" rel="noopener">↗</a></li>
+            </ol>
+          </div>
+          <div class="sources-col">
+            <h3><span>II</span> Taylorism &amp; industrial organization</h3>
+            <ol start="4">
+              <li><strong>Frederick Winslow Taylor</strong> — <em>The Principles of Scientific Management</em> (1911).</li>
+              <li><strong>OpenStax</strong> — <em>Principles of Management</em>, 3.4: Taylor-Made Management. <a href="https://openstax.org/books/principles-management/pages/3-4-taylor-made-management" target="_blank" rel="noopener">↗</a></li>
+              <li><strong>Motown Museum</strong> — Berry Gordy. <a href="https://archives.motownmuseum.org/people-acts/people-acts/active_tab/actor/item/gordy-berry-1929-present" target="_blank" rel="noopener">↗</a></li>
+            </ol>
+          </div>
+          <div class="sources-col">
+            <h3><span>III</span> Music, culture &amp; human communication</h3>
+            <ol start="7">
+              <li><strong>UNESCO</strong> — <em>Music and the Diversity of Cultural Expressions</em>. <a href="https://www.unesco.org/creativity/en/sector/music" target="_blank" rel="noopener">↗</a></li>
+              <li><strong>Taylor, Katz &amp; Grajeda (eds.)</strong> — <em>Music, Sound, and Technology in America</em> (2012). <a href="https://www.dukeupress.edu/Music-Sound-and-Technology-in-America" target="_blank" rel="noopener">↗</a></li>
+              <li><strong>Theodor W. Adorno</strong> — <em>The Culture Industry: Selected Essays on Mass Culture</em>.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="credits-block">
+          <div class="credit-card">
+            <h3>CREDITS</h3>
+            <p class="credit-label">Research &amp; Academic References</p>
+            <p>Library of Congress · Smithsonian Institution · UNESCO · OpenStax — Principles of Management · Motown Museum · Oxford Academic · Duke University Press</p>
+            <p class="credit-label">Literature &amp; Theoretical Contributions</p>
+            <p>Frederick Winslow Taylor — Scientific Management · David L. Morton Jr. — Sound Recording · Pekka Gronow — Music Recording and the Recording Industry · Theodor W. Adorno — Culture Industry</p>
+            <p class="credit-project">Project — Music, Industrialization, Taylorism &amp; Culture <span>Human Engineering</span></p>
+          </div>
+          <div class="credit-card">
+            <h3>ADDITIONAL CREDITS</h3>
+            <p class="credit-label">Music Technology</p>
+            <p>Peter Manning — <em>The Digital Audio Workstation</em> (Oxford University Press, 2013) · Xfer Records — <em>Serum 2 User Guide</em> (2025)</p>
+            <p class="credit-label">Industrial Music Production &amp; Taylorism</p>
+            <p>Motown Museum — Berry Gordy and the Motown Production System · The Song Factories Have Closed! — Academic Research (2024) · OpenStax — Principles of Management</p>
+            <p class="credit-label">Music, Culture &amp; Human Communication</p>
+            <p>Billboard — Rosalía: LUX and 13 Languages (2025) · Harvard Gazette — Is Beyoncé's New Album Country? (2024) · National Geographic — Black History in Country Music · PBS NewsHour — Bad Bunny's Super Bowl LX Performance (2026) · Associated Press — Bad Bunny and Super Bowl LX (2026) · Reuters — The Internet Says Kamala Harris Is Brat (2024) · University of Pennsylvania, Annenberg — TikTok Memes and Political Communication (2026)</p>
+          </div>
+        </div>
+        <footer class="outro-sign">
+          <span>BY BENCHAMA MOHAMMED</span>
+          <span>END OF RECORD — 19 / 19</span>
+          <a href="#top">RETURN TO THE BEGINNING ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PRESENTATION DECK CHROME ============ -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <div id="transition-layer" class="transition-layer" aria-hidden="true">
+    <div class="curtain curtain--gold"></div>
+    <div class="curtain curtain--dark"></div>
+    <div class="curtain curtain--iris"></div>
+    <div class="flash-panel"></div>
+    <div class="slice-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <div id="presentation-ui" class="presentation-ui" aria-hidden="true">
+    <div class="deck-meta">
+      <div class="deck-counter"><span id="deck-current">01</span><span class="deck-total" id="deck-total">/ 13</span></div>
+      <div class="deck-chapter" id="deck-chapter">GENESIS</div>
+    </div>
+    <div class="deck-progress" id="deck-progress"></div>
+    <div class="deck-controls">
+      <button id="deck-prev" type="button" aria-label="Previous slide">←</button>
+      <button id="deck-fullscreen" type="button" aria-label="Enter fullscreen">⛶</button>
+      <button id="deck-next" type="button" aria-label="Next slide">→</button>
+    </div>
+    <div class="deck-hint">SPACE / → NEXT &nbsp;·&nbsp; SHIFT+SPACE / ← PREV &nbsp;·&nbsp; F FULLSCREEN &nbsp;·&nbsp; ESC EXIT</div>
+  </div>
+
+  <!-- GSAP core + plugins (CDN). Site remains readable if these fail to load. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
+  <script src="main.js"></script>
+  <script src="presentation.js"></script>
+</body>
+</html>
